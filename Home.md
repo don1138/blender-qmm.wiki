@@ -2,7 +2,7 @@
 
 ## Noble Metals
 
-_A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. Gold, platinum, and the other platinum group metals (ruthenium, rhodium, palladium, osmium, iridium) are most often so classified. Silver, copper and mercury are less often to sometimes included as noble metals although each of these usually occurs in nature combined with sulfur. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
+_A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
 
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
@@ -14,6 +14,9 @@ _A noble metal is ordinarily regarded as a metallic chemical element that is gen
 ![Noble Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_noble.png)
 
 ## Base Metals
+
+_In contrast to noble metals, base metals may be distinguished by oxidizing or corroding relatively easily and reacting variably with diluted hydrochloric acid (HCl) to form hydrogen. - [Wikipedia](https://en.wikipedia.org/wiki/Base_metal)_
+
 * [Aluminium](https://github.com/don1138/blender-qmm/wiki/Aluminium)
 * [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
 * [Copper Fresnel](https://github.com/don1138/blender-qmm/wiki/Copper-Fresnel)
@@ -26,6 +29,9 @@ _A noble metal is ordinarily regarded as a metallic chemical element that is gen
 ![Base Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_base.png)
 
 ## Alloys
+
+_An alloy is a mixture of chemical elements of which at least one is a metal. Unlike chemical compounds with metallic bases, an alloy will retain all the properties of a metal in the resulting material, such as electrical conductivity, ductility, opacity, and luster, but may have properties that differ from those of the pure metals, such as increased strength or hardness. - [Wikipedia](https://en.wikipedia.org/wiki/Alloy)_
+
 * [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
 * [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
 * [Chrome](https://github.com/don1138/blender-qmm/wiki/Chrome)
