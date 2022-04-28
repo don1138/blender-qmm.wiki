@@ -1,5 +1,5 @@
 # Quick Metal Materials
-## Noble
+## Noble Metals
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
 * Palladium
@@ -9,7 +9,7 @@
 * Silver - Max
 * Silver - Pale
 
-## Base
+## Base Metals
 * Aluminium
 * Copper
 * Copper - Fresnel
