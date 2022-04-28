@@ -27,4 +27,10 @@
 * Steel
 
 ## Extras
+* Asphalt
+* Asphalt Bleached
+* Rubber Cutting Mat
+* Glass Hack
 * Liquid Mercury
+* Tinted Plaster
+* Wall Paint
