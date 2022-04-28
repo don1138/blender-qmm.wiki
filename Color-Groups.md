@@ -12,7 +12,7 @@
 
 ## [Gold](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
 * Gold
-* White Gold
+* White Gold (Pale Gold)
 * Golden Gold
 * Old Gold
 * Golden Yellow
