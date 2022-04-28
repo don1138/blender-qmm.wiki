@@ -1,6 +1,6 @@
 # Specular Node Group
 
-* Node that converts `IOR` value into `Specular` value
+* Node that converts an `IOR` value into a `Specular` value
 * **Used in:** Noble Metals, Base Metals, Alloys, Liquid Mercury
 
 ![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/node_specular.png)
