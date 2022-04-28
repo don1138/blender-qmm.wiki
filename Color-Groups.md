@@ -1,5 +1,13 @@
 # Color Groups
 
+## Copper
+* Copper
+* Pale Copper
+* Copper Red
+* Copper Penny
+* Copper Rose
+* Dontnod Copper
+
 ## Gold
 * Gold
 * White Gold
@@ -23,14 +31,6 @@
 * Roman Silver
 * Old Silver
 * Sonic Silver
-
-## Copper
-* Copper
-* Pale Copper
-* Copper Red
-* Copper Penny
-* Copper Rose
-* Dontnod Copper
 
 ## Titanium
 * Titanium
