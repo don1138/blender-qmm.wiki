@@ -1,6 +1,9 @@
 # Quick Metal Materials
 
 ## Noble Metals
+
+_A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. Gold, platinum, and the other platinum group metals (ruthenium, rhodium, palladium, osmium, iridium) are most often so classified. Silver, copper and mercury are less often to sometimes included as noble metals although each of these usually occurs in nature combined with sulfur. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
+
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
 * [Palladium](https://github.com/don1138/blender-qmm/wiki/Palladium)
