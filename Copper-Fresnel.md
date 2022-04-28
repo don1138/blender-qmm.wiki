@@ -5,3 +5,11 @@
 * **IOR:** N/A
 
 ![QMM 100](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_copper_fresnel.png)
+
+## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
+* Copper
+* Pale Copper
+* Copper Red
+* Copper Penny
+* Copper Rose
+* Dontnod Copper
