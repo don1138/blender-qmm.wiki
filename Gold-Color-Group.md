@@ -1,5 +1,3 @@
-# Gold Color Group
-
 ## Gold
 * **Color:** D4AF37
 
