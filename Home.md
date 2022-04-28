@@ -1,5 +1,7 @@
 # Quick Metal Materials
 
+![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-materials-render.jpg)
+
 ## Noble Metals
 
 _A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
