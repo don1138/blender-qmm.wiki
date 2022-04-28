@@ -1,6 +1,7 @@
 # Aluminium
-![QMM Aluminium](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_aluminium.png)
 * **Color:** 848789
 * **Specular:** 0.406
 * **Roughness:** 0.300
 * **IOR:** 1.440
+
+![QMM Aluminium](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_aluminium.png)
