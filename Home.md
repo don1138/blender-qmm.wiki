@@ -1,7 +1,5 @@
 # Quick Metal Materials
 
-![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-materials-render.jpg)
-
 ## Noble Metals
 
 _A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
@@ -61,3 +59,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 ## Nodes
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Specular)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Texturizer)
+
+## Images
+
+![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-materials-render.jpg)
