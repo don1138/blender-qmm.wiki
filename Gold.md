@@ -6,3 +6,5 @@
 * **IOR:** 0.470
 
 ![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold.png)
+
+## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
