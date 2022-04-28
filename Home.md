@@ -1,4 +1,5 @@
 # Quick Metal Materials
+
 ## Noble Metals
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
@@ -6,6 +7,8 @@
 * [Platinum](https://github.com/don1138/blender-qmm/wiki/Platinum)
 * [Silver](https://github.com/don1138/blender-qmm/wiki/Silver)
 * [Silver Fresnel](https://github.com/don1138/blender-qmm/wiki/Silver-Fresnel)
+
+![Noble Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_noble.png)
 
 ## Base Metals
 * [Aluminium](https://github.com/don1138/blender-qmm/wiki/Aluminium)
@@ -17,11 +20,15 @@
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
 
+![Base Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_base.png)
+
 ## Alloys
 * [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
 * [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
 * [Chrome](https://github.com/don1138/blender-qmm/wiki/Chrome)
 * [Steel](https://github.com/don1138/blender-qmm/wiki/Steel)
+
+![Alloys](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_alloys.png)
 
 ## Extras
 * Asphalt
@@ -31,6 +38,8 @@
 * [Liquid Mercury](https://github.com/don1138/blender-qmm/wiki/Liquid-Mercury)
 * Tinted Plaster
 * Wall Paint
+
+![Extras](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_extras.png)
 
 ## Color Groups
 * [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
