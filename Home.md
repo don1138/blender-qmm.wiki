@@ -42,9 +42,9 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 ## Extras
 * Asphalt
 * Asphalt Bleached
-* Rubber Cutting Mat
 * Glass Hack
 * [Liquid Mercury](https://github.com/don1138/blender-qmm/wiki/Liquid-Mercury)
+* Rubber Cutting Mat
 * Tinted Plaster
 * Wall Paint
 
