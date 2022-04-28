@@ -8,14 +8,14 @@
 * [Silver Fresnel](https://github.com/don1138/blender-qmm/wiki/Silver-Fresnel)
 
 ## Base Metals
-* Aluminium
-* Copper
-* Copper - Fresnel
-* Iron
-* Lead
-* Lead Rough
-* Titanium Polished
-* Titanium Textured
+* [Aluminium](https://github.com/don1138/blender-qmm/wiki/Aluminium)
+* [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
+* [Copper Fresnel](https://github.com/don1138/blender-qmm/wiki/Copper-Fresnel)
+* [Iron](https://github.com/don1138/blender-qmm/wiki/Iron)
+* [Lead](https://github.com/don1138/blender-qmm/wiki/Lead)
+* [Lead Rough](https://github.com/don1138/blender-qmm/wiki/Lead-Rough)
+* [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
+* [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
 
 ## Alloys
 * Brass
