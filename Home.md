@@ -18,17 +18,17 @@
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
 
 ## Alloys
-* Brass
-* Bronze
-* Chrome
-* Steel
+* [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
+* [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
+* [Chrome](https://github.com/don1138/blender-qmm/wiki/Chrome)
+* [Steel](https://github.com/don1138/blender-qmm/wiki/Steel)
 
 ## Extras
 * Asphalt
 * Asphalt Bleached
 * Rubber Cutting Mat
 * Glass Hack
-* Liquid Mercury
+* [Liquid Mercury](https://github.com/don1138/blender-qmm/wiki/Liquid-Mercury)
 * Tinted Plaster
 * Wall Paint
 
