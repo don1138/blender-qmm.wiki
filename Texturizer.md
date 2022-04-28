@@ -1,5 +1,6 @@
 # Texturizer Node Group
 
+* Node that adds color variance and bump texture
 * **Used in:** Titanium Textured
 
 ![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/node_texturizer.png)
