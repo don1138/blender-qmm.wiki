@@ -10,3 +10,12 @@ Uses the **Texturizer** node group
 * **Bump:** 0.100
 
 ![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_titanium_textured.png)
+
+## [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
+* Titanium
+* Pale Titanium
+* Dark Titanium
+* Metallic Titanium
+* Titanium White
+* Titanium Frost
+* Titanium Blue
