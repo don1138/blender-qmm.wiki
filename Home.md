@@ -15,7 +15,7 @@ _A noble metal is ordinarily regarded as a metallic chemical element that is gen
 
 ## Base Metals
 
-_In contrast to noble metals, base metals may be distinguished by oxidizing or corroding relatively easily and reacting variably with diluted hydrochloric acid (HCl) to form hydrogen. - [Wikipedia](https://en.wikipedia.org/wiki/Base_metal)_
+_In contrast to noble metals, base metals may be distinguished by oxidizing or corroding relatively easily and reacting variably with diluted hydrochloric acid (HCl) to form hydrogen. – [Wikipedia](https://en.wikipedia.org/wiki/Base_metal)_
 
 * [Aluminium](https://github.com/don1138/blender-qmm/wiki/Aluminium)
 * [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
@@ -30,7 +30,7 @@ _In contrast to noble metals, base metals may be distinguished by oxidizing or c
 
 ## Alloys
 
-_An alloy is a mixture of chemical elements of which at least one is a metal. Unlike chemical compounds with metallic bases, an alloy will retain all the properties of a metal in the resulting material, such as electrical conductivity, ductility, opacity, and luster, but may have properties that differ from those of the pure metals, such as increased strength or hardness. - [Wikipedia](https://en.wikipedia.org/wiki/Alloy)_
+_An alloy is a mixture of chemical elements of which at least one is a metal. Unlike chemical compounds with metallic bases, an alloy will retain all the properties of a metal in the resulting material, such as electrical conductivity, ductility, opacity, and luster, but may have properties that differ from those of the pure metals, such as increased strength or hardness. – [Wikipedia](https://en.wikipedia.org/wiki/Alloy)_
 
 * [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
 * [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
