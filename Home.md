@@ -1,6 +1,6 @@
 # Quick Metal Materials
 ## Noble
-* Gold
+* [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * Gold - Fresnel
 * Gold - Pale
 * Palladium
