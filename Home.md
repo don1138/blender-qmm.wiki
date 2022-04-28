@@ -48,5 +48,5 @@
 * [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
 
 ## Nodes
-* Specular
+* [Specular](https://github.com/don1138/blender-qmm/wiki/Specular)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Texturizer)
