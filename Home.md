@@ -41,7 +41,7 @@
 
 ![Extras](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_extras.png)
 
-## Color Groups
+## [Color Groups](https://github.com/don1138/blender-qmm/wiki/Color-Groups)
 * [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
 * [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
 * [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
