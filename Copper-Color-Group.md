@@ -1,5 +1,3 @@
-# Copper Color Group
-
 ## Copper
 * **Color:** B87333
 
