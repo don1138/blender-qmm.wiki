@@ -1,6 +1,7 @@
 # Copper Fresnel
-![QMM 100](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_copper_fresnel.png)
 * **Color:** B87333
 * **Specular:** N/A
 * **Roughness:** 0.400
 * **IOR:** N/A
+
+![QMM 100](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_copper_fresnel.png)
