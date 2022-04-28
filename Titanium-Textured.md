@@ -4,4 +4,9 @@
 * **Roughness:** 0.550
 * **IOR:** 2.160
 
+Uses the **Texturizer** node group
+* **Saturation:** 0.500
+* **Mix:** 0.500
+* **Bump:** 0.100
+
 ![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_titanium_textured.png)
