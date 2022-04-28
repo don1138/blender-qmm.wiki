@@ -1,5 +1,7 @@
 # Color Groups
 
+![QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-color-groups.png)
+
 ## [Copper](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
 * Copper
 * Pale Copper
