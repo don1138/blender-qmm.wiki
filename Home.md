@@ -31,3 +31,9 @@
 * Liquid Mercury
 * Tinted Plaster
 * Wall Paint
+
+## Color Groups
+* Copper Color Group
+* Gold Color Group
+* Silver Color Group
+* [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
