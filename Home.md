@@ -2,8 +2,8 @@
 ## Noble Metals
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
-* Palladium
-* Platinum
+* [Palladium](https://github.com/don1138/blender-qmm/wiki/Palladium)
+* [Platinum](https://github.com/don1138/blender-qmm/wiki/Platinum)
 * Silver
 * Silver - Fresnel
 * Silver - Max
