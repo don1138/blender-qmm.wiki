@@ -4,16 +4,13 @@
 * [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
 * [Palladium](https://github.com/don1138/blender-qmm/wiki/Palladium)
 * [Platinum](https://github.com/don1138/blender-qmm/wiki/Platinum)
-* Silver
-* Silver - Fresnel
-* Silver - Max
-* Silver - Pale
+* [Silver](https://github.com/don1138/blender-qmm/wiki/Silver)
+* [Silver Fresnel](https://github.com/don1138/blender-qmm/wiki/Silver-Fresnel)
 
 ## Base Metals
 * Aluminium
 * Copper
 * Copper - Fresnel
-* Copper - Max
 * Iron
 * Lead
 * Lead Rough
