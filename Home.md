@@ -33,7 +33,7 @@
 * Wall Paint
 
 ## Color Groups
-* Copper Color Group
+* [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
 * [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
-* Silver Color Group
+* [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
 * [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
