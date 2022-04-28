@@ -1,8 +1,8 @@
 # Gold
 
-![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold.png)
-
 * **Color:** D4AF37
 * **Specular:** 1.625
 * **Roughness:** 0.175
 * **IOR:** 0.470
+
+![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold.png)
