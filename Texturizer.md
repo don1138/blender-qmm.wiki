@@ -75,3 +75,7 @@ Adjusts `Strength` of **Bump** output.
 **Outputs:**
 * Result to **Bump** `Height`
 * Result to **Group Output** `Height`
+
+# Images
+![QMM Texturizer - Roughness](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-roughness.jpg)
+![QMM Texturizer - Mix & Saturation](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-sat-mix.jpg)
