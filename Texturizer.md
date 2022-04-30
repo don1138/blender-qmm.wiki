@@ -10,6 +10,7 @@
 
 ### Color
 ### Roughness
+* **Default Value:** 0.565
 
 ### Saturation
 Adjusts `Saturation` of **Noise > Separate RGB (Green)** output
