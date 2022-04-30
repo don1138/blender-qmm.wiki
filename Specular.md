@@ -4,6 +4,8 @@
 * **Used in:** Noble Metals, Base Metals, Alloys, Liquid Mercury
 
 # Group
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-specular-group.png)
+
 ## Inputs
 
 ### IOR
@@ -14,7 +16,7 @@
 ### IOR
 
 # Nodes
-![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/node_specular.png)
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-specular-nodes.png)
 
 ## Settings
 
