@@ -3,17 +3,20 @@
 * Node that adds color variance and bump texture
 * **Used in:** Titanium Textured
 
-![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/node_texturizer.png)
+# Group
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-group.png)
 
 ## Inputs
 
 ### Color
+### Roughness
+
 ### Saturation
-Adjusts `Saturation` of **Noise Texture Color** output
+Adjusts `Saturation` of **Noise > Separate RGB (Green)** output
 * **Default Value:** 0.500
 
 ### Mix
-Adjusts `Factor` of **Mix RGB (Overlay)** output
+Adjusts `Factor` of **Mix RGB (Multiply)** output
 * **Default Value:** 0.500
 
 ### Bump
@@ -24,9 +27,21 @@ Adjusts `Strength` of **Bump** output.
 
 ## Outputs
 ### Color
-### Vector
+### Rough Ceiling
+**Map Range** from `min (roughness - 0.1)` to `max (roughness)`
+### Roughness
+**Noise** (green channel) mixed (overlay) with roughness value
+### Rough Floor
+**Map Range** from `min (roughness)` to `max (roughness + 0.1)`
+### Height
+**Noise** (blue channel) crunched by **Map Range**
+### Normal
+**Noise** (blue channel) crunched by **Map Range** and passed through **Bump**
 
-## Internal Node Settings
+# Nodes
+![Texturizer Node Group - Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-nodes.png)
+
+## Settings
 
 ### Noise Texture
 
@@ -43,7 +58,7 @@ Adjusts `Strength` of **Bump** output.
 * **Roughness:** 0.500
 * **Distortion:** 0.00
 
-### Map Range
+### Map Range (to Height and Bump Outputs)
 **Inputs:**
 * Value (from **Noise Texture** `Factor`)
 
