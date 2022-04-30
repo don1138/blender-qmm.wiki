@@ -28,11 +28,11 @@ Adjusts `Strength` of **Bump** output.
 
 ## Outputs
 ### Color
-### Rough Ceiling
+### Rough Ceiling (Shiny)
 **Map Range** from `min (roughness - 0.1)` to `max (roughness)`
 ### Roughness
 **Noise** (green channel) mixed (overlay) with roughness value
-### Rough Floor
+### Rough Floor (Matte)
 **Map Range** from `min (roughness)` to `max (roughness + 0.1)`
 ### Height
 **Noise** (blue channel) crunched by **Map Range**
