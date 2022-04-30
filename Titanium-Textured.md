@@ -4,7 +4,7 @@
 * **Roughness:** 0.550
 * **IOR:** 2.160
 
-Uses the **Texturizer** node group
+Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer) node group
 * **Roughness:** 0.550
 * **Saturation:** 0.500
 * **Mix:** 0.500
