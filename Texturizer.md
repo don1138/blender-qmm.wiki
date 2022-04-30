@@ -45,28 +45,32 @@ Adjusts `Strength` of **Bump** output.
 
 ### Noise Texture
 
-**Inputs:**
-* Vector (from **Group Input**)
-
-**Outputs:**
-* Factor (to **Map Range**)
-* Color (to **Hue Saturation Value**)
-
 **Settings:**
 * **Scale:** 256.000
 * **Detail:** 2.000
 * **Roughness:** 0.500
 * **Distortion:** 0.00
 
-### Map Range (to Height and Bump Outputs)
 **Inputs:**
-* Value (from **Noise Texture** `Factor`)
+* Vector from **Group Input**
 
 **Outputs:**
-* Result (to **Bump** `Height`)
+* Color to **Hue Saturation Value**
+* Color to **Separate RGB**
+  * Green channel to Roughness
+  * Blue channel to Bump
+
+### Map Range (Bump)
 
 **Settings:**
 * **From Min:** 0.500
 * **From Max:** 0.600
 * **To Min:** 0.000
 * **To Max:** 1.00
+
+**Inputs:**
+* Value from **Noise Texture** `Factor`
+
+**Outputs:**
+* Result to **Bump** `Height`
+* Result to **Group Output** `Height`
