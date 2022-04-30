@@ -5,6 +5,7 @@
 * **IOR:** 2.160
 
 Uses the **Texturizer** node group
+* **Roughness:** 0.550
 * **Saturation:** 0.500
 * **Mix:** 0.500
 * **Bump:** 0.100
