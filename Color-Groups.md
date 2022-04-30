@@ -41,7 +41,7 @@
 * Titanium Frost
 * Titanium Blue
 
-## Images
+# Images
 
 ![QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-color-groups.png)
 
