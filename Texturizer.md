@@ -71,7 +71,7 @@ Adjusts `Strength` of **Bump** output.
 * **To Max:** `(roughness)`
 
 **Inputs:**
-* Value from **Noise Texture** (green channel)
+* Value from **Noise** (green channel)
 
 **Outputs:**
 * Result to **Group Output** `Rough Ceiling`
@@ -86,7 +86,7 @@ Adjusts `Strength` of **Bump** output.
 * **To Max:** `(roughness + 0.1)`
 
 **Inputs:**
-* Value from **Noise Texture** (green channel)
+* Value from **Noise** (green channel)
 
 **Outputs:**
 * Result to **Group Output** `Rough Floor`
@@ -100,7 +100,7 @@ Adjusts `Strength` of **Bump** output.
 * **To Max:** `1.0`
 
 **Inputs:**
-* Value from **Noise Texture** `Factor`
+* Value from **Noise** `Factor`
 
 **Outputs:**
 * Result to **Bump** `Height`
