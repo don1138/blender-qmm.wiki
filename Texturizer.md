@@ -71,7 +71,7 @@ Adjusts `Strength` of **Bump** output.
 * **To Max:** `(roughness)`
 
 **Inputs:**
-* Value from **Noise Texture** > **Separate RGB** `Green`
+* Value from **Noise Texture** (green channel)
 
 **Outputs:**
 * Result to **Group Output** `Rough Ceiling`
