@@ -61,6 +61,8 @@ Adjusts `Strength` of **Bump** output.
   * Green channel to Roughness
   * Blue channel to Bump
 
+***
+
 ### Map Range (Rough Ceiling)
 
 **Settings:**
@@ -76,6 +78,8 @@ Adjusts `Strength` of **Bump** output.
 **Outputs:**
 * Result to **Group Output** `Rough Ceiling`
 
+***
+
 ### Map Range (Rough Floor)
 
 **Settings:**
@@ -90,6 +94,8 @@ Adjusts `Strength` of **Bump** output.
 
 **Outputs:**
 * Result to **Group Output** `Rough Floor`
+
+***
 
 ### Map Range (Bump)
 
