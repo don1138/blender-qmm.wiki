@@ -86,7 +86,7 @@ Adjusts `Strength` of **Bump** output.
 * **To Max:** `(roughness + 0.1)`
 
 **Inputs:**
-* Value from **Noise Texture** > **Separate RGB** `Green`
+* Value from **Noise Texture** (green channel)
 
 **Outputs:**
 * Result to **Group Output** `Rough Floor`
