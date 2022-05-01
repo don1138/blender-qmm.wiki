@@ -61,13 +61,43 @@ Adjusts `Strength` of **Bump** output.
   * Green channel to Roughness
   * Blue channel to Bump
 
+### Map Range (Rough Ceiling)
+
+**Settings:**
+
+* **From Min:** `0.4`
+* **From Max:** `0.6`
+* **To Min:** `(roughness - 0.1)`
+* **To Max:** `(roughness)`
+
+**Inputs:**
+* Value from **Noise Texture** > **Separate RGB** `Green`
+
+**Outputs:**
+* Result to **Group Output** `Rough Ceiling`
+
+### Map Range (Rough Floor)
+
+**Settings:**
+
+* **From Min:** `0.6`
+* **From Max:** `0.8`
+* **To Min:** `(roughness)`
+* **To Max:** `(roughness + 0.1)`
+
+**Inputs:**
+* Value from **Noise Texture** > **Separate RGB** `Green`
+
+**Outputs:**
+* Result to **Group Output** `Rough Floor`
+
 ### Map Range (Bump)
 
 **Settings:**
-* **From Min:** 0.500
-* **From Max:** 0.600
-* **To Min:** 0.000
-* **To Max:** 1.00
+* **From Min:** `0.5`
+* **From Max:** `0.6`
+* **To Min:** `0.00`
+* **To Max:** `1.0`
 
 **Inputs:**
 * Value from **Noise Texture** `Factor`
