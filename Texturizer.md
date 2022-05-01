@@ -10,19 +10,19 @@
 
 ### Color
 ### Roughness
-* **Default Value:** 0.565
+* **Default Value:** `0.565`
 
 ### Saturation
 Adjusts `Saturation` of **Noise > Separate RGB (Green)** output
-* **Default Value:** 0.500
+* **Default Value:** `0.5`
 
 ### Mix
 Adjusts `Factor` of **Mix RGB (Multiply)** output
-* **Default Value:** 0.500
+* **Default Value:** `0.5`
 
 ### Bump
 Adjusts `Strength` of **Bump** output.
-* **Default Value:** 0.100
+* **Default Value:** `0.1`
 
 ### Vector
 
@@ -47,10 +47,10 @@ Adjusts `Strength` of **Bump** output.
 ### Noise Texture
 
 **Settings:**
-* **Scale:** 256.000
-* **Detail:** 2.000
-* **Roughness:** 0.500
-* **Distortion:** 0.00
+* **Scale:** `256.0`
+* **Detail:** `2.0`
+* **Roughness:** `0.5`
+* **Distortion:** `0.0`
 
 **Inputs:**
 * Vector from **Group Input**
