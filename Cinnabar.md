@@ -1,7 +1,7 @@
 # Cinnabar
 * **Color:** E34234
 * **Specular:** 2.975
-* **Roughness:** 0.450
+* **Roughness:** 0.4
 * **IOR:** 2.905
 
 Uses a **Color Ramp** to set **Base Color**
