@@ -10,7 +10,7 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 * **Mix:** (N/A)
 * **Bump:** 0.050
 
-Uses a **Color Ramp:** to set Base Color
+Uses a **Color Ramp** to set **Base Color**
 * **Step 1:** 913832
 * **Step 2:** E34234
 * **Factor:** [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer) Roughness output
