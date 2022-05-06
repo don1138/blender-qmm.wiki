@@ -21,4 +21,4 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 
 Cinnabar has been used for its color since antiquity in the Near East, including as a rouge-type cosmetic, in the New World since the Olmec culture, and in China since as early as the Yangshao culture, where it was used in coloring stoneware. 
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Cinnabar)
+– [Wikipedia](https://en.wikipedia.org/wiki/Cinnabar)
