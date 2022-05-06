@@ -6,8 +6,8 @@
 
 Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer) node group
 * **Roughness:** 0.4
-* **Saturation:** 0.500 (N/A)
-* **Mix:** 0.500 (N/A)
+* **Saturation:** (N/A)
+* **Mix:** (N/A)
 * **Bump:** 0.050
 
 Uses a **Color Ramp:** to set Base Color
