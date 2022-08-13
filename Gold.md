@@ -18,5 +18,5 @@
 * Pirate Gold
 * Golden Yellow
 * Golden Gold
-* Harvest Gold
 * Golden Poppy
+* Harvest Gold
