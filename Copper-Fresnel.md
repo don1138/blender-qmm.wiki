@@ -8,8 +8,9 @@
 
 ## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
 * Copper
+* PBM Copper
+* Dontnod Copper
 * Pale Copper
 * Copper Red
 * Copper Penny
 * Copper Rose
-* Dontnod Copper
