@@ -9,11 +9,12 @@
 ## [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
 * Silver
 * Pale Silver
-* Basic Silver
+* PBM Silver
 * Crayola Silver
 * Silver Pink
+* Basic Silver
 * Silver Sand
 * Silver Chalice
-* Roman Silver
 * Old Silver
+* Roman Silver
 * Sonic Silver
