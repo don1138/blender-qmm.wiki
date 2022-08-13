@@ -1,6 +1,6 @@
 # Mercury
 
-* **Color:** 747B81
+* **Color:** E5E4E4
 * **Specular:** 0.700
 * **Roughness:** 0.000
 * **IOR:** 1.620
