@@ -1,17 +1,3 @@
-* Gold
-* PBM Gold
-* White Gold
-* Crayola Gold
-* Vegas Gold
-* Old Gold
-* Satin Sheen Gold
-* Pirate Gold
-* Golden Yellow
-* Golden Gold
-* Golden Poppy
-* Harvest Gold
-
-
 ## Gold
 * **Color:** D4AF37
 
