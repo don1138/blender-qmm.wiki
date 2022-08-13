@@ -6,10 +6,10 @@
 
 ![QMM Copper](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_copper.png)
 
-## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
-* Copper
+## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)* Copper
+* PBM Copper
+* Dontnod Copper
 * Pale Copper
 * Copper Red
 * Copper Penny
 * Copper Rose
-* Dontnod Copper
