@@ -1,6 +1,6 @@
 # Platinum
 
-* **Color:** D5D0C8
+* **Color:** D7D2CA
 * **Specular:** 1.546
 * **Roughness:** 0.200
 * **IOR:** 2.085
