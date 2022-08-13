@@ -1,5 +1,5 @@
 # Aluminium
-* **Color:** 848789
+* **Color:** F5F5F6
 * **Specular:** 0.406
 * **Roughness:** 0.300
 * **IOR:** 1.440
