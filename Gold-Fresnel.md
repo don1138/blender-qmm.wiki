@@ -9,12 +9,14 @@
 
 ## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
 * Gold
-* White Gold (Pale Gold)
-* Golden Gold
-* Old Gold
-* Golden Yellow
-* Golden Poppy
+* PBM Gold
+* White Gold
 * Crayola Gold
 * Vegas Gold
+* Old Gold
 * Satin Sheen Gold
 * Pirate Gold
+* Golden Yellow
+* Golden Gold
+* Golden Poppy
+* Harvest Gold
