@@ -1,5 +1,5 @@
 # Lead
-* **Color:** A6A7AA
+* **Color:** D0CFD1
 * **Specular:** 1.407
 * **Roughness:** 0.700
 * **IOR:** 2.010
