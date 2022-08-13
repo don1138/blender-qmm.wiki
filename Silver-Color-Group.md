@@ -7,7 +7,7 @@
 * **Color:** FCFAF5
 ## PBM Silver
 ![Silver Color - Pale Silver](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_silver_pbm.png)
-* **Color:** FCFAF5
+* **Color:** FBF9F6
 ## Crayola Silver
 ![Silver Color - Crayola Silver](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_silver_crayola.png)
 * **Color:** C9C0BB
