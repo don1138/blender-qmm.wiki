@@ -1,5 +1,5 @@
 # Chrome
-* **Color:** FFFFFF
+* **Color:** C4C5C4
 * **Specular:** 2.066
 * **Roughness:** 0.120
 * **IOR:** 2.370
