@@ -14,9 +14,9 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 
 ## [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
 * Titanium
+* Titanium White
 * Pale Titanium
+* Titanium Frost
 * Dark Titanium
 * Metallic Titanium
-* Titanium White
-* Titanium Frost
 * Titanium Blue
