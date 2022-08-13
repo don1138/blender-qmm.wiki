@@ -1,5 +1,5 @@
 # Iron
-* **Color:** A19D94
+* **Color:** C1BEBB
 * **Specular:** 0.516
 * **Roughness:** 0.400
 * **IOR:** 1.510
