@@ -1,6 +1,6 @@
 # Color Groups
 
-## [Copper](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
+## [Copper](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
 * Copper
 * Pale Copper
 * Copper Red
@@ -8,7 +8,7 @@
 * Copper Rose
 * Dontnod Copper
 
-## [Gold](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
+## [Gold](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
 * Gold
 * White Gold (Pale Gold)
 * Golden Gold
@@ -20,7 +20,7 @@
 * Satin Sheen Gold
 * Pirate Gold
 
-## [Silver](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
+## [Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * Silver
 * Pale Silver
 * Basic Silver
@@ -32,7 +32,7 @@
 * Old Silver
 * Sonic Silver
 
-## [Titanium](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
+## [Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 * Titanium
 * Pale Titanium
 * Dark Titanium
