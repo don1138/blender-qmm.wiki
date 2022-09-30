@@ -61,7 +61,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Color Group Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * [Color Group Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 
-## Nodes
+## Node Groups
 * [Group Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
 * [Group Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
 * [Group Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
