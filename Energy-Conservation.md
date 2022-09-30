@@ -3,7 +3,7 @@
 * Converts an `IOR` value into a `Specular` value
 * Adds fresnel adjustment to base color
 * Adds `Clearcoat` adjustment based on `IOR`
-* **Used in:** ALL materials, both metal and dialectic, except:
+* **Used in:** ALL materials, both metal and dialectric, except:
   * **Gold** and **Silver** because: _IOR value is too low_
   * **Gold (Fresnel)**, **Silver (Fresnel)**, and **Copper (Fresnel)** because: _not compatible with node setup_
   * **Glass Hack** because: _not relevant_
