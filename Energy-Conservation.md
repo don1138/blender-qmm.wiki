@@ -30,3 +30,6 @@
 # Nodes
 
 ## Settings
+
+# Notes
+* Based on technique from [Get proper energy conserving materials in Cycles (YouTube)](https://www.youtube.com/watch?v=kgORQ5tMe2I)
