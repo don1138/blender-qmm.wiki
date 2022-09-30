@@ -5,3 +5,6 @@
 * **IOR:** 1.180
 
 ![QMM Bronze](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_bronze.png)
+
+# Notes
+* Bronze is an alloy of copper/tin
