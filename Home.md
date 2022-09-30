@@ -1,6 +1,6 @@
 # Quick Metal Materials
 
-![Blender QMM (Quick Metal Materials)](https://github.com/don1138/blender-qmm/blob/main/blender-qmm.jpg)
+![Blender QMM (Quick Metal Materials)](https://github.com/don1138/blender-qmm/blob/main/imx/blender-qmm.jpg)
 
 ## Noble Metals
 
