@@ -62,10 +62,10 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Color Group Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 
 ## Nodes
-* [Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Canisotrophy)
-* [Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Energy-Conservation)
-* [Specular](https://github.com/don1138/blender-qmm/wiki/Specular)
-* [Texturizer](https://github.com/don1138/blender-qmm/wiki/Texturizer)
+* [Group Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
+* [Group Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
+* [Group Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
+* [Group Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
 
 ## Images
 
