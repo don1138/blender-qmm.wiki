@@ -4,9 +4,9 @@
 * Adds fresnel adjustment to base color
 * Adds `Clearcoat` adjustment based on `IOR`
 * **Used in:** ALL materials, both metal and dialectic, except:
-  * **Gold** and **Silver** because: IOR value is too low
-  * **Gold (Fresnel)**, **Silver (Fresnel)**, and **Copper (Fresnel)** because: not compatable with node setup
-  * **Glass Hack** because: not relevant
+  * **Gold** and **Silver** because: _IOR value is too low_
+  * **Gold (Fresnel)**, **Silver (Fresnel)**, and **Copper (Fresnel)** because: _not compatible with node setup_
+  * **Glass Hack** because: _not relevant_
 
 # Group
 
