@@ -17,6 +17,8 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 
 ![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_cinnabar.png)
 
+# Notes
+
 **Cinnabar** is the bright scarlet to brick-red form of mercury sulfide. It is the most common source ore for refining elemental mercury, and is the historic source for the brilliant red or scarlet pigment termed vermilion and associated red mercury pigments.
 
 Cinnabar has been used for its color since antiquity in the Near East, including as a rouge-type cosmetic, in the New World since the Olmec culture, and in China since as early as the Yangshao culture, where it was used in coloring stoneware. 
