@@ -56,16 +56,16 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 ![Extras](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_extras.png)
 
 ## [Color Groups](https://github.com/don1138/blender-qmm/wiki/Color-Groups)
-* [Color Group Copper](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
-* [Color Group Gold](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
-* [Color Group Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
-* [Color Group Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
+* [Copper](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
+* [Gold](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
+* [Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
+* [Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 
 ## Node Groups
-* [Group Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
-* [Group Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
-* [Group Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
-* [Group Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
+* [Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
+* [Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
+* [Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
+* [Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
 
 ## Images
 
