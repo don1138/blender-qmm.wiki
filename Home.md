@@ -63,6 +63,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 
 ## Nodes
 * [Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Canisotrophy)
+* [Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Energy-Conservation)
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Specular)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Texturizer)
 
