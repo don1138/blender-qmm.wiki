@@ -1,0 +1,16 @@
+# Tin
+* **Color:** E7E7E7
+* **Specular:** 1.585
+* **Roughness:** 0.2
+* **IOR:** 2.106
+
+Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Canisotrophy) node group
+* **Noise Scale:** 16
+* **XY Scale:** 0.500
+* **Z Scale:** 25
+* **XY Min Value:** 0.100
+* **XY Max Value:** 0.300
+* **ZY Min Value:** 0.100
+* **Z Max Value:** 0.300
+
+![QMM Tin](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_tin.png)
