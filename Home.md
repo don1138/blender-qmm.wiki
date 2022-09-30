@@ -25,8 +25,10 @@ _In contrast to noble metals, base metals may be distinguished by oxidizing or c
 * [Iron](https://github.com/don1138/blender-qmm/wiki/Iron)
 * [Lead](https://github.com/don1138/blender-qmm/wiki/Lead)
 * [Lead Rough](https://github.com/don1138/blender-qmm/wiki/Lead-Rough)
+* [Tin](https://github.com/don1138/blender-qmm/wiki/Tin)
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
+* [Zinc](https://github.com/don1138/blender-qmm/wiki/Zinc)
 
 ![Base Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_base.png)
 
@@ -60,6 +62,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Titanium-Color-Group)
 
 ## Nodes
+* [Canistrophy](https://github.com/don1138/blender-qmm/wiki/Canistrophy)
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Specular)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Texturizer)
 
