@@ -7,7 +7,7 @@
 Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Canisotrophy) node group
 * **Noise Scale:** 16
 * **XY Scale:** 0.500
-* **Z Scale:** 25
+* **Z Scale:** 24
 * **XY Min Value:** 0.100
 * **XY Max Value:** 0.300
 * **ZY Min Value:** 0.100
