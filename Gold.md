@@ -20,3 +20,10 @@
 * Golden Gold
 * Golden Poppy
 * Harvest Gold
+
+# Notes
+* White gold is an alloy of gold and nickel
+* 14k white gold is 58.3% gold
+* 18k white gold is 75% gold
+* In the final process of manufacturing, white gold is rhodium plated
+
