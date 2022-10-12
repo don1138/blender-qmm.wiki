@@ -21,6 +21,7 @@
 ### Reference
 
 * [Blender 3D tip — Realistic Specular value in Principled shader](https://www.blendernation.com/2018/11/05/blender-3d-tip-realistic-specular-value-in-principled-shader/#prettyPhoto)
+* [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I)
 * [Chaos - Understanding metalness](https://www.chaos.com/blog/understanding-metalness)
 * [PHYSICALLYBASED - A database of physically based values for CG artists](https://physicallybased.info/)
 
