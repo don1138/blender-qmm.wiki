@@ -1,3 +1,8 @@
 * [Metal materials "9 MOST USED METAL" blender 2.82](https://www.youtube.com/watch?v=Y3sagbyFNPc)
 * [Index of Refraction values (IOR) - For use with 3d modeling / rendering and animation applications](https://pixelandpoly.com/ior.html)
 * [RefractiveIndex.INFO | Refractive index database](https://refractiveindex.info/)
+* [Refraction Index of Various Substances for 3D modelers](https://www.robinwood.com/Catalog/Technical/Gen3DTuts/Gen3DPages/RefractionIndexList.html)
+* [CG Society - A complete IOR list](https://forums.cgsociety.org/t/a-complete-ior-list/1070401)
+* [Wikipedia - Copper (color)](https://en.wikipedia.org/wiki/Copper_(color))
+* [Wikipedia - Gold (color)](https://en.wikipedia.org/wiki/Gold_(color))
+* [Wikipedia - Silver (color)](https://en.wikipedia.org/wiki/Silver_(color))
