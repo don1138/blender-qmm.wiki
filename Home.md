@@ -67,6 +67,8 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
 
+## Sources
+* [Sources](https://github.com/don1138/blender-qmm/wiki/Sources)
 ## Images
 
 ![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-materials-render.jpg)
