@@ -3,6 +3,7 @@
 ### The original inspiration
 
 * [Metal materials "9 MOST USED METAL" blender 2.82](https://www.youtube.com/watch?v=Y3sagbyFNPc)
+* [non PBR MATERIAL "GOLD , SILVER AND COPPER" blender 2.82](https://www.youtube.com/watch?v=arIB-8e7XA0&list=PLIYQ-ZAdPFlTCmhZUWsuIz_myd2eI_D2O)
 
 ### Colors
 
