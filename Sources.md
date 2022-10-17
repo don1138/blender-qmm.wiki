@@ -21,6 +21,7 @@
 
 ### Reference
 
+* [Base - Arnold for Maya User Guide](https://docs.arnoldrenderer.com/display/A5AFMUG/Base)
 * [Blender 3D tip — Realistic Specular value in Principled shader](https://www.blendernation.com/2018/11/05/blender-3d-tip-realistic-specular-value-in-principled-shader/#prettyPhoto)
 * [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I)
 * [Chaos - Understanding metalness](https://www.chaos.com/blog/understanding-metalness)
