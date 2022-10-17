@@ -2,8 +2,8 @@
 
 ### The original inspiration
 
-* [Metal materials "9 MOST USED METAL" blender 2.82 (YouTube)](https://www.youtube.com/watch?v=Y3sagbyFNPc)
-* [non PBR MATERIAL "GOLD , SILVER AND COPPER" blender 2.82 (YouTube)](https://www.youtube.com/watch?v=arIB-8e7XA0&list=PLIYQ-ZAdPFlTCmhZUWsuIz_myd2eI_D2O)
+* [Metal materials "9 MOST USED METAL" blender 2.82](https://www.youtube.com/watch?v=Y3sagbyFNPc) (YouTube)
+* [non PBR MATERIAL "GOLD , SILVER AND COPPER" blender 2.82](https://www.youtube.com/watch?v=arIB-8e7XA0&list=PLIYQ-ZAdPFlTCmhZUWsuIz_myd2eI_D2O) (YouTube)
 
 ### Colors
 
@@ -24,7 +24,7 @@
 * [Base - Arnold for Maya User Guide](https://docs.arnoldrenderer.com/display/A5AFMUG/Base)
 * [Blender 3D tip — Realistic Specular value in Principled shader](https://www.blendernation.com/2018/11/05/blender-3d-tip-realistic-specular-value-in-principled-shader/#prettyPhoto)
 * [Chaos - Understanding metalness](https://www.chaos.com/blog/understanding-metalness)
-* [Get proper energy conserving materials in Cycles (YouTube)](https://www.youtube.com/watch?v=kgORQ5tMe2I)
+* [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I) (YouTube)
 * [Material Studies: Metals](https://www.artstation.com/artwork/aL4JR)
 * [PHYSICALLYBASED - A database of physically based values for CG artists](https://physicallybased.info/)
 
