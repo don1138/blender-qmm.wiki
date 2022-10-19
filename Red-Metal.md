@@ -15,7 +15,7 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 * **Mix:** (N/A)
 * **Bump:** 0.050
 
-![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_cinnabar.png)
+![QMM Red Metal](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_red_metal.png)
 
 <!--
 # Notes
