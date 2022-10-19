@@ -25,6 +25,7 @@ _In contrast to noble metals, base metals may be distinguished by oxidizing or c
 * [Iron](https://github.com/don1138/blender-qmm/wiki/Iron)
 * [Lead](https://github.com/don1138/blender-qmm/wiki/Lead)
 * [Lead Rough](https://github.com/don1138/blender-qmm/wiki/Lead-Rough)
+* [Nickel](https://github.com/don1138/blender-qmm/wiki/Nickel)
 * [Tin](https://github.com/don1138/blender-qmm/wiki/Tin)
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
