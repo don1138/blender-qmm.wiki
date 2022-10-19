@@ -13,6 +13,11 @@
 
 ![Gold Color - White Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold_pale.png)
 
+## Chaos Gold
+* **Color:** F3C968
+
+![Gold Color - White Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold_chaos.png)
+
 ## Crayola Gold
 * **Color:** E6BE8A
 
