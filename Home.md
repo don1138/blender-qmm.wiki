@@ -47,7 +47,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 ## Extras
 * Asphalt
 * Asphalt Bleached
-* [Cinnabar](https://github.com/don1138/blender-qmm/wiki/Cinnabar)
+* [Red Metal](https://github.com/don1138/blender-qmm/wiki/Red-Metal)
 * Glass Hack
 * [Mercury](https://github.com/don1138/blender-qmm/wiki/Mercury)
 * Rubber Cutting Mat
