@@ -7,7 +7,7 @@
 
 ![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold.png)
 
-## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
+## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
 * Gold
 * PBM Gold
 * White Gold
