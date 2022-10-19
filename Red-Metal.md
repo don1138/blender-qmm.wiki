@@ -1,8 +1,8 @@
 # Red Metal
 * **Color:** E34234
-* **Specular:** 2.975
+* **Specular:** 3.249
 * **Roughness:** 0.4
-* **IOR:** 2.905
+* **IOR:** 3.080
 
 Uses a **Color Ramp** to set **Base Color**
 * **Step 1:** 913832
