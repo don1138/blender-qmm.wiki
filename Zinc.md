@@ -1,7 +1,7 @@
 # Zinc
 * **Color:** DFDDDA
-* **Specular:** 2.062
+* **Specular:** 1.237
 * **Roughness:** 0.300
-* **IOR:** 2.368
+* **IOR:** 1.918
 
 ![QMM Zinc](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_zinc.png)
