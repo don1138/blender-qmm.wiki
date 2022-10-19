@@ -3,6 +3,11 @@
 
 ![Titanium Color - Titanium](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_titanium.png)
 
+## Chaos Titanium
+* **Color:** FCF9EA
+
+![Titanium Color - Chaos Titanium](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_titanium_chaos.png)
+
 ## Titanium White
 * **Color:** F3F4F7
 
@@ -17,6 +22,11 @@
 * **Color:** B0AFA9
 
 ![Titanium Color - Titanium Frost](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_titanium_frost.png)
+
+## PBM Titanium
+* **Color:** 9D948B
+
+![Titanium Color - PBM Titanium](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_titanium_pbm.png)
 
 ## Dark Titanium
 * **Color:** 878681
