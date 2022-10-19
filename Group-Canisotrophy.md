@@ -15,7 +15,7 @@
 * **Default Value:** `0.500`
 
 ### Z Scale:
-* **Default Value:** `25`
+* **Default Value:** `24`
 
 ### XY Min Value:
 * **Default Value:** `0.100`
