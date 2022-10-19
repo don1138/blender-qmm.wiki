@@ -1,5 +1,5 @@
 # Titanium Textured
-* **Color:** C1BAB1
+* **Color:** CEC9C3
 * **Specular:** 1.684
 * **Roughness:** 0.550
 * **IOR:** 2.160
