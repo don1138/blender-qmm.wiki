@@ -1,7 +1,7 @@
 # Tin
 * **Color:** E7E7E7
 * **Specular:** 1.585
-* **Roughness:** 0.2
+* **Roughness:** 0.35
 * **IOR:** 2.106
 
 Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Canisotrophy) node group
