@@ -1,7 +1,7 @@
 # Iron
 * **Color:** C1BEBB
-* **Specular:** 0.516
-* **Roughness:** 0.400
-* **IOR:** 1.510
+* **Specular:** 3.046
+* **Roughness:** 0.300
+* **IOR:** 2.950
 
 ![QMM Iron](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_iron.png)
