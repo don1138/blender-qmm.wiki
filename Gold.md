@@ -5,7 +5,7 @@
 * **Roughness:** 0.140
 * **IOR:** 1.35
 
-![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold.png)
+![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold_pbm.png)
 
 ## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
 * Gold
