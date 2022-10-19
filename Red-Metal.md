@@ -13,7 +13,7 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer
 * **Roughness:** 0.4
 * **Saturation:** (N/A)
 * **Mix:** (N/A)
-* **Bump:** 0.050
+* **Bump:** 0.0125
 
 ![QMM Red Metal](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_red_metal.png)
 
