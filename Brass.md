@@ -1,8 +1,8 @@
 # Brass
 * **Color:** F2E6B0
-* **Specular:** 1.710
-* **Roughness:** 0.200
-* **IOR:** 0.460
+* **Specular:** 0.128
+* **Roughness:** 0.380
+* **IOR:** 1.225
 
 ![QMM Brass](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_brass.png)
 
