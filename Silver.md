@@ -1,11 +1,11 @@
 # Silver
 
-* **Color:** AAA9AD
-* **Specular:** 6.036
-* **Roughness:** 0.250
-* **IOR:** 0.180
+* **Color:** FBF9F6
+* **Specular:** 0.019
+* **Roughness:** 0.115
+* **IOR:** 1.082
 
-![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_silver.png)
+![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_silver_pale.png)
 
 ## [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
 * Silver
