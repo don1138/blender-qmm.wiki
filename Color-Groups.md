@@ -2,43 +2,51 @@
 
 ## [Copper](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
 * Copper
+* PBM Copper
+* Dontnod Copper
 * Pale Copper
 * Copper Red
 * Copper Penny
 * Copper Rose
-* Dontnod Copper
 
 ## [Gold](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
 * Gold
+* PBM Gold
 * White Gold (Pale Gold)
-* Golden Gold
-* Old Gold
-* Golden Yellow
-* Golden Poppy
+* Chaos Gold
 * Crayola Gold
 * Vegas Gold
+* Old Gold
 * Satin Sheen Gold
 * Pirate Gold
+* Golden Gold
+* Pirate Gold
+* Golden Gold
+* Golden Yellow
+* Golden Poppy
 
 ## [Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * Silver
 * Pale Silver
-* Basic Silver
+* PBM Silver
 * Crayola Silver
 * Silver Pink
+* Basic Silver
 * Silver Sand
 * Silver Chalice
-* Roman Silver
 * Old Silver
+* Roman Silver
 * Sonic Silver
 
 ## [Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 * Titanium
-* Pale Titanium
-* Dark Titanium
-* Metallic Titanium
 * Titanium White
+* Chaos Titanium
+* Titanium Pale
 * Titanium Frost
+* PBM Titanium
+* Titanium Dark
+* Titanium Metallic
 * Titanium Blue
 
 # Images
