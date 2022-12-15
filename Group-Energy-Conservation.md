@@ -12,7 +12,7 @@
 ## Inputs
 
 ### IOR
-* **Default Value:** 1.52 (safe baseline)
+* **Default Value:** 1.52
 
 ### Diffuse (Base)
 * **Default Value:** #AFC0CA
