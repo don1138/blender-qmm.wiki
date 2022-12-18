@@ -5,6 +5,7 @@
 * **Used in:** [Tin](https://github.com/don1138/blender-qmm/wiki/Tin)
 
 # Group
+![Canisotrophy Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canisotrophy-group.png)
 
 ## Inputs
 
@@ -35,7 +36,7 @@
 * To `Height` input on a **Bump** node
 
 # Nodes
-
+![Canisotrophy Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canisotrophy-nodes.png)
 
 # Settings
 
