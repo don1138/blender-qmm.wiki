@@ -28,7 +28,7 @@
 * [Material Studies: Metals](https://www.artstation.com/artwork/aL4JR)
 * [PHYSICALLYBASED - A database of physically based values for CG artists](https://physicallybased.info/)
 
-### Metal Material Tutorials
+### Tutorials
 
 * **artist.B**
   * [Brushed Steel](https://www.youtube.com/watch?v=o0zm9ocmIaI)
