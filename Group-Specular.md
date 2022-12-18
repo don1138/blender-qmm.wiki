@@ -21,3 +21,6 @@
 ## Settings
 
 Uses **Math** nodes to process the equation `( ( IOR − 1 ) / ( IOR + 1 ) ) ² / 0.08`
+
+# Images
+![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-ec-card.jpg)
