@@ -6,7 +6,7 @@
 
 ![QMM 100](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_copper_fresnel.png)
 
-## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Copper-Color-Group)
+## [Copper Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
 * Copper
 * PBM Copper
 * Dontnod Copper
