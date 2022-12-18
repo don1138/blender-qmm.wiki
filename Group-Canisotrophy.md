@@ -2,7 +2,7 @@
 
 * Node that adds a fake anisotropic texture
 * Meant to add realism to the surface of tin cans and other cylindrical objects
-* **Used in:** [Tin](https://github.com/don1138/blender-qmm/wiki/Tin)
+* **Used in:** [**Tin**](https://github.com/don1138/blender-qmm/wiki/Tin)
 
 # Group
 ![Canisotrophy Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-group.png)
