@@ -7,7 +7,7 @@
 
 ![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_silver_pale.png)
 
-## [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Silver-Color-Group)
+## [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * Silver
 * Pale Silver
 * PBM Silver
