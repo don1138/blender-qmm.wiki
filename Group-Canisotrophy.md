@@ -34,9 +34,20 @@
 * **Default Value:** `0.300`
 
 ## Outputs
-### To Roughness
-* To `Roughness` input on a **Shader** node
-* To `Height` input on a **Bump** node
+
+### - To Roughness & Bump -
+* Unconnected socket used as a label
+* Indicates that the other outputs connect to:
+  * `Roughness` input on a **Shader** node
+  * `Height` input on a **Bump** node
+
+
+### XYZ
+* Outputs stretched noise along X axis, and radial noise on Z axis
+* Best for cylinders and related shapes
+
+### XY Only
+* Outputs stretched noise along X axis
 
 # Nodes
 ![Canisotrophy Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-nodes.png)
@@ -44,3 +55,4 @@
 # Settings
 
 # Images
+![Canisotrophy Card](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-card.jpg)
