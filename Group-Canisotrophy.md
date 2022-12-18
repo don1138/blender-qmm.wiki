@@ -43,11 +43,11 @@
 
 
 ### XYZ
-* Outputs stretched noise along X axis, and radial noise on Z axis
+* **Output:** stretched noise along X axis, and radial noise on Z axis
 * Best for cylinders and related shapes
 
 ### XY Only
-* Outputs stretched noise along X axis
+* **Output:** stretched noise along X axis
 
 # Nodes
 ![Canisotrophy Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-nodes.png)
