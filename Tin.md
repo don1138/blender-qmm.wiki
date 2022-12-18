@@ -4,7 +4,7 @@
 * **Roughness:** 0.35
 * **IOR:** 2.106
 
-Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Canisotrophy) node group
+Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy) node group
 * **Noise Scale:** 16
 * **XY Scale:** 0.500
 * **Z Scale:** 24
