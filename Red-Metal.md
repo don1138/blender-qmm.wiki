@@ -7,9 +7,9 @@
 Uses a **Color Ramp** to set **Base Color**
 * **Step 1:** 913832
 * **Step 2:** E34234
-* **Factor:** [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer) Roughness output
+* **Factor:** [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer) Roughness output
 
-Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Texturizer) node group
+Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer) node group
 * **Roughness:** 0.4
 * **Saturation:** (N/A)
 * **Mix:** (N/A)
