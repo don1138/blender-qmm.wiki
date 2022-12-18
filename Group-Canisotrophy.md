@@ -43,7 +43,7 @@
 
 
 ### XYZ
-* **Output:** Stretched noise along X axis, and radial noise on Z axis
+* **Output:** Stretched noise along X axis, and stretched radial noise on Z axis
 * Best for cylinders and related shapes
 
 ### XY Only
