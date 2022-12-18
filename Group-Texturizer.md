@@ -1,7 +1,7 @@
 # Texturizer Node Group
 
 * Node that adds color variance and bump texture
-* **Used in:** [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured), [Red Metal](https://github.com/don1138/blender-qmm/wiki/Red-Metal)
+* **Used in:** [**Titanium Textured**](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured), [**Red Metal**](https://github.com/don1138/blender-qmm/wiki/Red-Metal)
 
 # Group
 ![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-group.png)
