@@ -4,4 +4,4 @@
 * **Roughness:** 0.300
 * **IOR:** 2.950
 
-![QMM Iron](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_iron.png)
+![QMM Iron](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_iron.png)

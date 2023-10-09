@@ -4,7 +4,7 @@
 * **Used in:** Replaced with [**Energy Conservation**](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation) group
 
 # Group
-![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-specular-group.png)
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-specular-group.png)
 
 ## Inputs
 
@@ -16,11 +16,11 @@
 ### IOR
 
 # Nodes
-![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-specular-nodes.png)
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-specular-nodes.png)
 
 ## Settings
 
 Uses **Math** nodes to process the equation `( ( IOR − 1 ) / ( IOR + 1 ) ) ² / 0.08`
 
 # Images
-![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-ec-card.jpg)
+![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-card.jpg)

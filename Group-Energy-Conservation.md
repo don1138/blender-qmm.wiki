@@ -8,7 +8,7 @@
   * **Glass Hack** because: _not relevant_
 
 # Group
-![Energy Conservation Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-ec-group.png)
+![Energy Conservation Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-group.png)
 
 ## Inputs
 
@@ -30,7 +30,7 @@
 ### IOR
 
 # Nodes
-![Energy Conservation Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-ec-nodes.png)
+![Energy Conservation Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-nodes.png)
 
 ## Settings
 
@@ -42,4 +42,4 @@
 * Technique sourced from [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I) (YouTube)
 
 # Images
-![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-ec-card.jpg)
+![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-card.jpg)

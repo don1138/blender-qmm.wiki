@@ -4,7 +4,7 @@
 * **Used in:** [**Titanium Textured**](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured), [**Red Metal**](https://github.com/don1138/blender-qmm/wiki/Red-Metal)
 
 # Group
-![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-group.png)
+![Texturizer Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-texturizer-group.png)
 
 ## Inputs
 
@@ -40,7 +40,7 @@ Adjusts `Strength` of **Bump** output.
 **Noise** (blue channel) crunched by **Map Range** and passed through **Bump**
 
 # Nodes
-![Texturizer Node Group - Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-nodes.png)
+![Texturizer Node Group - Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-texturizer-nodes.png)
 
 ## Settings
 
@@ -113,5 +113,5 @@ Adjusts `Strength` of **Bump** output.
 * Result to **Group Output** `Height`
 
 # Images
-![QMM Texturizer - Roughness](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-roughness.jpg)
-![QMM Texturizer - Mix & Saturation](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-texturizer-sat-mix.jpg)
+![QMM Texturizer - Roughness](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-texturizer-roughness.jpg)
+![QMM Texturizer - Mix & Saturation](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-texturizer-sat-mix.jpg)

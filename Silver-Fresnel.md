@@ -5,7 +5,7 @@
 * **Roughness:** 0.250
 * **IOR:** N/A
 
-![QMM Silver](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_silver_fresnel.png)
+![QMM Silver](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_silver_fresnel.png)
 
 ## [Silver Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * Silver

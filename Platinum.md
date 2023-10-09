@@ -5,4 +5,4 @@
 * **Roughness:** 0.110
 * **IOR:** 2.330
 
-![QMM Platinum](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_platinum.png)
+![QMM Platinum](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_platinum.png)

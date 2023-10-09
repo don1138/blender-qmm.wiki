@@ -51,6 +51,6 @@
 
 # Images
 
-![QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-color-groups.png)
+![QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-color-groups.png)
 
-![Blender QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-color-groups-render.jpg)
+![Blender QMM Color Groups](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-color-groups-render.jpg)

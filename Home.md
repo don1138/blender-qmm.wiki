@@ -13,7 +13,7 @@ _A noble metal is ordinarily regarded as a metallic chemical element that is gen
 * [Silver](https://github.com/don1138/blender-qmm/wiki/Silver)
 * [Silver Fresnel](https://github.com/don1138/blender-qmm/wiki/Silver-Fresnel)
 
-![Noble Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_noble.png)
+![Noble Metals](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/strip_noble.png)
 
 ## Base Metals
 
@@ -31,7 +31,7 @@ _In contrast to noble metals, base metals may be distinguished by oxidizing or c
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
 * [Zinc](https://github.com/don1138/blender-qmm/wiki/Zinc)
 
-![Base Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_base.png)
+![Base Metals](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/strip_base.png)
 
 ## Alloys
 
@@ -42,7 +42,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Chrome](https://github.com/don1138/blender-qmm/wiki/Chrome)
 * [Steel](https://github.com/don1138/blender-qmm/wiki/Steel)
 
-![Alloys](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_alloys.png)
+![Alloys](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/strip_alloys.png)
 
 ## Extras
 * Asphalt
@@ -54,7 +54,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * Tinted Plaster
 * Wall Paint
 
-![Extras](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_extras.png)
+![Extras](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/strip_extras.png)
 
 ## [Color Groups](https://github.com/don1138/blender-qmm/wiki/Color-Groups)
 * [Copper](https://github.com/don1138/blender-qmm/wiki/Color-Group-Copper)
@@ -72,4 +72,4 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Sources](https://github.com/don1138/blender-qmm/wiki/Sources)
 ## Images
 
-![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-materials-render.jpg)
+![Blender QMM Materials](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-materials-render.jpg)

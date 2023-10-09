@@ -5,4 +5,4 @@
 * **Roughness:** 0.000
 * **IOR:** 1.620
 
-![QMM Mercury](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_mercury.png)
+![QMM Mercury](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_mercury.png)

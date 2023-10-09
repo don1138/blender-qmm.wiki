@@ -4,4 +4,4 @@
 * **Roughness:** 0.565
 * **IOR:** 2.010
 
-![QMM Rough](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_lead_rough.png)
+![QMM Rough](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_lead_rough.png)

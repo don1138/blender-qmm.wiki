@@ -5,7 +5,7 @@
 * **Used in:** [**Tin**](https://github.com/don1138/blender-qmm/wiki/Tin)
 
 # Group
-![Canisotrophy Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-group.png)
+![Canisotrophy Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-canistrophy-group.png)
 
 ## Inputs
 
@@ -50,9 +50,9 @@
 * **Output:** Stretched noise along X axis
 
 # Nodes
-![Canisotrophy Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-nodes.png)
+![Canisotrophy Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-canistrophy-nodes.png)
 
 # Settings
 
 # Images
-![Canisotrophy Card](https://github.com/don1138/blender-qmm/blob/main/imx/qmm-canistrophy-card.jpg)
+![Canisotrophy Card](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-canistrophy-card.jpg)
