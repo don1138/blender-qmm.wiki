@@ -15,7 +15,7 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Text
 * **Mix:** (N/A)
 * **Bump:** 0.0125
 
-![QMM Red Metal](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_red_metal.png)
+![QMM Red Metal](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_red_metal.png)
 
 <!--
 # Notes

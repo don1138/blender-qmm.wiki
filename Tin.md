@@ -13,4 +13,4 @@ Uses the [**Canisotrophy**](https://github.com/don1138/blender-qmm/wiki/Group-Ca
 * **ZY Min Value:** 0.100
 * **Z Max Value:** 0.300
 
-![QMM Tin](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_tin.png)
+![QMM Tin](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_tin.png)

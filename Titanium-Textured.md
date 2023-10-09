@@ -10,7 +10,7 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Text
 * **Mix:** 0.500
 * **Bump:** 0.100
 
-![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_titanium_textured.png)
+![QMM Textured](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_titanium_textured.png)
 
 ## [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 * Titanium

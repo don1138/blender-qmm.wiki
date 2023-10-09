@@ -5,7 +5,7 @@
 * **Roughness:** 0.175
 * **IOR:** N/A
 
-![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/swatches/swatch_gold_fresnel.png)
+![QMM Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/swatch_gold_fresnel.png)
 
 ## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Gold-Color-Group)
 * Gold
