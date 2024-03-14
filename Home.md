@@ -43,7 +43,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 
 ## Minor Metals
 
-* [Chromium](https://github.com/don1138/blender-qmm/wiki/Chrome)
+* [Chromium](https://github.com/don1138/blender-qmm/wiki/Chromium)
 * [Mercury](https://github.com/don1138/blender-qmm/wiki/Mercury)
 * Silicon
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
