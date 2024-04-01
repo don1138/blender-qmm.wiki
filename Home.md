@@ -52,7 +52,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 ## Extras
 * Asphalt
 * Asphalt Bleached
-* CarPaint
+* Car Paint
 * Cinnabar Lacquer
 * Glass Hack
 * Mithryl
