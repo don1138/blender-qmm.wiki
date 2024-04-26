@@ -1,17 +1,23 @@
 # More Steel
 
+- 22 popular steel alloys
+- These materials all use an **Uneven Roughness** node to set the `Roughness` value.
+
 ---
 
 **Carbon Steel**
+
 - Carbon Steel New
 - Carbon Steel Weathered
 
 **Stainless Steel**
+
 - 304 Common Stainless Steel
 - 316 High-Chromium Stainless Steel
 - High-Alloy Stainless Steel
 
 **Alloy Steel**
+
 - 4140 Steel - Chromium Molybdenum (Cr-Mo)
 - 4340 Steel - Nickel-Chromium-Molybdenum (Ni-Cr-Mo)
 - Nickel-Vanadium Steel
@@ -23,6 +29,7 @@
   - A572 Structural Steel
 
 **Specialty Steels**
+
 - Case-Hardened Steel
 - HSLA Steel (High-Strength, Low-Alloy Steel)
 - Maraging Steel
