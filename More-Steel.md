@@ -6,6 +6,8 @@
 
 ---
 
+![Steel Alloy Thumbs](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/steel-materials-thumbs.jpg)
+
 **Carbon Steel**
 
 - Carbon Steel New
