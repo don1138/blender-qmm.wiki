@@ -37,6 +37,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 
 * [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
 * [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
+* Orichalcum
 * [Steel](https://github.com/don1138/blender-qmm/wiki/Steel)
 * [More Steel](https://github.com/don1138/blender-qmm/wiki/More-Steel)
 
