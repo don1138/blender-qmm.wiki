@@ -9,6 +9,7 @@
 ## Inputs
 
 ### Color
+### Scale
 ### Roughness
 * **Default Value:** `0.565`
 
