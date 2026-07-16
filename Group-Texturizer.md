@@ -64,7 +64,7 @@ Adjusts `Strength` of **Bump** output.
 
 ***
 
-### Map Range (Rough Ceiling)
+### Map Range (Roughness - Polished)
 
 **Settings:**
 
@@ -81,7 +81,7 @@ Adjusts `Strength` of **Bump** output.
 
 ***
 
-### Map Range (Rough Floor)
+### Map Range (Roughness - Matte)
 
 **Settings:**
 
