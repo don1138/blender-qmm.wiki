@@ -3,6 +3,11 @@
 
 ![Gold Color - Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold.png)
 
+## Spectral Gold
+* **Color:** FEDFA1
+
+Derived from spectral optical data and used by the default QMM Gold material.
+
 ## PBM Gold
 * **Color:** F9E4A4
 

@@ -17,7 +17,11 @@
 * [CG Society - A complete IOR list](https://forums.cgsociety.org/t/a-complete-ior-list/1070401)
 * [Index of Refraction values (IOR) - For use with 3d modeling / rendering and animation applications](https://pixelandpoly.com/ior.html)
 * [Refraction Index of Various Substances for 3D modelers](https://www.robinwood.com/Catalog/Technical/Gen3DTuts/Gen3DPages/RefractionIndexList.html)
+
+### Optical and physical material data
+
 * [RefractiveIndex.INFO | Refractive index database](https://refractiveindex.info/)
+* Hikmet Koyuncu — *Physical Based Values List, Second Edition*
 
 ### Reference
 

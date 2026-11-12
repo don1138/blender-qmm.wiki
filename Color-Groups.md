@@ -11,6 +11,7 @@
 
 ## [Gold](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
 * Gold
+* Spectral Gold
 * PBM Gold
 * White Gold (Pale Gold)
 * Chaos Gold
@@ -20,10 +21,9 @@
 * Satin Sheen Gold
 * Pirate Gold
 * Golden Gold
-* Pirate Gold
-* Golden Gold
 * Golden Yellow
 * Golden Poppy
+* Harvest Gold
 
 ## [Silver](https://github.com/don1138/blender-qmm/wiki/Color-Group-Silver)
 * Silver

@@ -2,18 +2,31 @@
 
 ![Blender QMM (Quick Metal Materials)](https://github.com/don1138/blender-qmm/blob/main/imx/blender-qmm.jpg)
 
+## Requirements
+
+* Blender 4.5 LTS or later
+
+## Installation
+
+1. Download the latest QMM extension ZIP from [Releases](https://github.com/don1138/blender-qmm/releases).
+2. Do not extract the ZIP.
+3. In Blender, open **Edit > Preferences > Add-ons**.
+4. Open the menu, choose **Install from Disk…**, and select the ZIP.
+5. Enable **QMM (Quick Metal Materials)** if necessary.
+
 ## Noble Metals
 
 _A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
 
 * [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
+* [Iridium](https://github.com/don1138/blender-qmm/wiki/Iridium)
+* [Osmium](https://github.com/don1138/blender-qmm/wiki/Osmium)
+* [Osmium Crystalline](https://github.com/don1138/blender-qmm/wiki/Osmium-Crystalline)
 * [Palladium](https://github.com/don1138/blender-qmm/wiki/Palladium)
 * [Platinum](https://github.com/don1138/blender-qmm/wiki/Platinum)
+* [Rhodium](https://github.com/don1138/blender-qmm/wiki/Rhodium)
 * [Silver](https://github.com/don1138/blender-qmm/wiki/Silver)
-* [Copper Fresnel](https://github.com/don1138/blender-qmm/wiki/Copper-Fresnel)
-* [Gold Fresnel](https://github.com/don1138/blender-qmm/wiki/Gold-Fresnel)
-* [Silver Fresnel](https://github.com/don1138/blender-qmm/wiki/Silver-Fresnel)
 
 ![Noble Metals](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/strip_noble.png)
 
@@ -50,6 +63,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * Silicon
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
+* [Tungsten](https://github.com/don1138/blender-qmm/wiki/Tungsten)
 
 ## Extras
 * Asphalt
@@ -76,6 +90,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
 * [Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
 * Metal Flake
+* [Osmium Crystalline Surface](https://github.com/don1138/blender-qmm/wiki/Group-Osmium-Crystalline-Surface)
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
 * Steel Roughness
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
