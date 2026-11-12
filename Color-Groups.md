@@ -40,11 +40,11 @@
 
 ## [Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 * Titanium
-* Titanium White
 * Chaos Titanium
-* Titanium Pale
-* Titanium Frost
+* Titanium White
 * PBM Titanium
+* Titanium Frost
+* Titanium Warm
 * Titanium Dark
 * Titanium Metallic
 * Titanium Blue

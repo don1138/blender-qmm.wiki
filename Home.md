@@ -18,7 +18,6 @@
 
 _A noble metal is ordinarily regarded as a metallic chemical element that is generally resistant to corrosion and is usually found in nature in its raw form. – [Wikipedia](https://en.wikipedia.org/wiki/Noble_metal)_
 
-* [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
 * [Gold](https://github.com/don1138/blender-qmm/wiki/Gold)
 * [Iridium](https://github.com/don1138/blender-qmm/wiki/Iridium)
 * [Osmium](https://github.com/don1138/blender-qmm/wiki/Osmium)
@@ -35,6 +34,7 @@ _A noble metal is ordinarily regarded as a metallic chemical element that is gen
 _In contrast to noble metals, base metals may be distinguished by oxidizing or corroding relatively easily and reacting variably with diluted hydrochloric acid (HCl) to form hydrogen. – [Wikipedia](https://en.wikipedia.org/wiki/Base_metal)_
 
 * [Aluminium](https://github.com/don1138/blender-qmm/wiki/Aluminium)
+* [Copper](https://github.com/don1138/blender-qmm/wiki/Copper)
 * [Iron](https://github.com/don1138/blender-qmm/wiki/Iron)
 * [Lead](https://github.com/don1138/blender-qmm/wiki/Lead)
 * [Lead Rough](https://github.com/don1138/blender-qmm/wiki/Lead-Rough)
@@ -50,7 +50,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 
 * [Brass](https://github.com/don1138/blender-qmm/wiki/Brass)
 * [Bronze](https://github.com/don1138/blender-qmm/wiki/Bronze)
-* Orichalcum
+* [Orichalcum](https://github.com/don1138/blender-qmm/wiki/Orichalcum)
 * [Steel](https://github.com/don1138/blender-qmm/wiki/Steel)
 * [More Steel](https://github.com/don1138/blender-qmm/wiki/More-Steel)
 
@@ -60,7 +60,7 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 
 * [Chromium](https://github.com/don1138/blender-qmm/wiki/Chromium)
 * [Mercury](https://github.com/don1138/blender-qmm/wiki/Mercury)
-* Silicon
+* [Silicon](https://github.com/don1138/blender-qmm/wiki/Silicon)
 * [Titanium Polished](https://github.com/don1138/blender-qmm/wiki/Titanium-Polished)
 * [Titanium Textured](https://github.com/don1138/blender-qmm/wiki/Titanium-Textured)
 * [Tungsten](https://github.com/don1138/blender-qmm/wiki/Tungsten)
@@ -86,15 +86,15 @@ _An alloy is a mixture of chemical elements of which at least one is a metal. Un
 * [Titanium](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 
 ## Node Groups
-* Anisotrophy X
+* [Anisotrophy X](https://github.com/don1138/blender-qmm/wiki/Group-Anisotrophy-X)
 * [Canisotrophy](https://github.com/don1138/blender-qmm/wiki/Group-Canisotrophy)
 * [Energy Conservation](https://github.com/don1138/blender-qmm/wiki/Group-Energy-Conservation)
-* Metal Flake
+* [Metal Flake](https://github.com/don1138/blender-qmm/wiki/Group-Metal-Flake)
 * [Osmium Crystalline Surface](https://github.com/don1138/blender-qmm/wiki/Group-Osmium-Crystalline-Surface)
 * [Specular](https://github.com/don1138/blender-qmm/wiki/Group-Specular)
-* Steel Roughness
+* [Steel Roughness](https://github.com/don1138/blender-qmm/wiki/Group-Steel-Roughness)
 * [Texturizer](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer)
-* Uneven Roughness
+* [Uneven Roughness](https://github.com/don1138/blender-qmm/wiki/Group-Uneven-Roughness)
 
 ## Sources
 * [Sources](https://github.com/don1138/blender-qmm/wiki/Sources)

@@ -1,11 +1,12 @@
 # Titanium Textured
-* **Color:** CEC9C3
-* **Specular:** 1.684
-* **Roughness:** 0.550
+* **Color:** C1BAB1
+* **Roughness:** 0.23–0.38
 * **IOR:** 2.160
+* **Edge Tint:** `(1.939808, 1.880272, 1.764035)`
 
 Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Texturizer) node group
-* **Roughness:** 0.550
+* **Scale:** 512.0
+* **Roughness:** 0.350
 * **Saturation:** 0.500
 * **Mix:** 0.500
 * **Bump:** 0.100
@@ -14,9 +15,11 @@ Uses the [**Texturizer**](https://github.com/don1138/blender-qmm/wiki/Group-Text
 
 ## [Titanium Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Titanium)
 * Titanium
+* Chaos Titanium
 * Titanium White
-* Pale Titanium
+* PBM Titanium
 * Titanium Frost
-* Dark Titanium
-* Metallic Titanium
+* Titanium Warm
+* Titanium Dark
+* Titanium Metallic
 * Titanium Blue

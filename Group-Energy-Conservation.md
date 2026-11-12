@@ -1,43 +1,64 @@
-# Energy Conservation Node Group
+# Energy Conservation v5 Node Group
 
-* Converts an `IOR` value into a `Specular` value
-* Adds fresnel adjustment to base color
-* Adds `Clearcoat` adjustment based on `IOR`
-* **Used in:** All materials, both metal and dielectric, except **Glass Hack**, where it is not relevant
-
-# Group
-![Energy Conservation Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-group.png)
+* Converts IOR into a Principled-compatible specular value
+* Applies dielectric or metallic Fresnel behavior to the reflectivity color
+* Supports automatic or custom edge tint
+* **Used in:** QMM materials except Glass Hack
 
 ## Inputs
 
+### Reflectivity
+* **Default Value:** `(0.215860, 0.215860, 0.215861)`
+* Supplies the base reflective color
+
+### Roughness
+* **Default Value:** `0.2`
+* Controls the Fresnel calculation and passes through to the output
+
 ### IOR
-* **Default Value:** 1.52
+* **Default Value:** `1.45`
+* Drives the specular conversion and Fresnel calculation
 
-### Diffuse (Base)
-* **Default Value:** #AFC0CA
+### Normal
+* Optional normal input for the Fresnel calculation
 
-### Specular
-* **Default Value:** #191919
+### Edge Tint
+* **Default Value:** `(0.01, 0.01, 0.01)`
+* Supplies a custom grazing-angle color
+
+### Custom/Auto
+* **Default Value:** `0.0`
+* Switches between the automatically derived edge color and `Edge Tint`
+
+### Metal/Dielectric
+* **Default Value:** `0.0`
+* Switches the Fresnel and automatic edge-color behavior between dielectric and metallic materials
 
 ## Outputs
+
 ### Color
-* **Fresnel** mix of **Diffuse** and **Specular** color inputs
+Reflectivity adjusted for the selected Fresnel and edge-tint behavior.
+
 ### Specular
+Principled-compatible specular value calculated from IOR.
+
+### Roughness
+Pass-through of the `Roughness` input.
+
 ### Clearcoat
-* **Specular** value multiplied by 10
+Specular value multiplied by `10` for the legacy clearcoat workflow.
+
 ### IOR
+Pass-through of the `IOR` input.
 
-# Nodes
+## Notes
+
+The group retains the output name **Clearcoat** for compatibility with its existing node setup. In current Principled BSDF terminology this corresponds to the coat controls.
+
+Technique sourced from [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I) (YouTube).
+
+## Images
+
+![Energy Conservation Node Group](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-group.png)
+
 ![Energy Conservation Nodes](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-nodes.png)
-
-## Settings
-
-# Notes
-* If you don’t have a specular color specified, just use white for metals and black for dielectrics.
-* I tend to grab the **hue** of the diffuse color, set the **value** to either almost white (`0.99, 0.99, 0.99`) or almost black (`0.01, 0.01, 0.01`), and eyeball the **saturation** to something under `0.5` for white or over `0.5` for black.
-* If the edge fresnel is looking a bit too much, disconnect the **IOR** output – but leave the **Specular** output connected; that’s the good stuff – and set the shader node IOR to `1.52`, the safe standard.
-* If you want even more energy conservation, set the **Principled BSDF** to **Multiscatter GGX**.
-* Technique sourced from [Get proper energy conserving materials in Cycles](https://www.youtube.com/watch?v=kgORQ5tMe2I) (YouTube)
-
-# Images
-![Energy Conservation Card](https://github.com/don1138/blender-qmm/blob/main/imx/wiki/qmm-ec-card.jpg)
