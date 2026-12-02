@@ -10,6 +10,4 @@
 ## Notes
 This material uses the same optical values as [Osmium](https://github.com/don1138/blender-qmm/wiki/Osmium), with a procedural faceted surface for crystallized osmium jewelry, collectible discs, and other grown crystalline forms.
 
-## [Osmium Crystalline Surface](https://github.com/don1138/blender-qmm/wiki/Group-Osmium-Crystalline-Surface)
-
-The node group combines fine, randomly oriented crystal facets with broader growth texture. It modifies the shader normal and does not require mesh subdivision or displacement.
+Uses the node group [Osmium Crystalline Surface](https://github.com/don1138/blender-qmm/wiki/Group-Osmium-Crystalline-Surface) node group. The node group combines fine, randomly oriented crystal facets with broader growth texture. It modifies the shader normal and does not require mesh subdivision or displacement.
