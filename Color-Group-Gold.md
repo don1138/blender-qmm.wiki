@@ -1,7 +1,7 @@
 ## Gold
 * **Color:** D4AF37
 
-![Gold Color - Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold.png)
+![Gold Color - Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold_gold.png)
 
 ## Spectral Gold
 * **Color:** FEDFA1
