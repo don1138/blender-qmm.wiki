@@ -5,6 +5,8 @@
 * **IOR:** 1.335
 * **Edge Tint:** `(1.040075, 1.111826, 1.486759)`
 
+![Gold](https://github.com/don1138/blender-qmm/blob/main/imx/swatches/cg_swatch_gold.png)
+
 The default material color is derived from spectral optical data. **PBM Gold** remains available in the Gold Color Group.
 
 ## [Gold Color Group](https://github.com/don1138/blender-qmm/wiki/Color-Group-Gold)
